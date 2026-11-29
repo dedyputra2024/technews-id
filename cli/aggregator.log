@@ -1,0 +1,911 @@
+=================================================== 
+[RUN] Sat 11/28/2026 11:03:23.63 
+=================================================== 
+=================================================================
+   TechNews ID - Multi-Source Global & Local Aggregator v3.0     
+=================================================================
+
+[FETCH - International] The Verge ...
+  [+] [Gadget] [The Verge] Yooka-Laylee’s free upgrade is skipping Xbox (ID: 75)
+  [+] [Gadget] [The Verge] The new iPad Mini is getting its first major discount for Black Friday (ID: 76)
+
+[FETCH - International] TechCrunch ...
+  [+] [AI] [TechCrunch] OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work (ID: 77)
+  [+] [AI] [TechCrunch] Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’ (ID: 78)
+  [+] [Cybersecurity] [TechCrunch] 1Password said hackers broke into its internal systems, but customer passwords are safe (ID: 79)
+
+[FETCH - International] Ars Technica ...
+  [+] [AI] [Ars Technica] Etsy clarifies AI terms after seller backlash (ID: 80)
+  [+] [Cybersecurity] [Ars Technica] A familiar Iranian hacking group has found a new way to cause chaos (ID: 81)
+  [+] [AI] [Ars Technica] AI may soon change what it means to be a theoretical physicist (ID: 82)
+
+[FETCH - International] Engadget ...
+=================================================== 
+[RUN] Sat 11/28/2026 11:04:44.74 
+=================================================== 
+=================================================================
+   TechNews ID - Multi-Source Global & Local Aggregator v3.0     
+=================================================================
+
+[FETCH - International] The Verge ...
+
+[FETCH - International] TechCrunch ...
+  [+] [AI] [TechCrunch] Want to buy your kid an AI toy this Christmas? Not in New York (ID: 83)
+  [+] [Cybersecurity] [TechCrunch] DOJ accuses former cyber executive of defrauding ransomware victims by secretly paying hackers (ID: 84)
+  [+] [AI] [TechCrunch] Character.AI’s plan to auction off users’ private chats challenged by state AGs (ID: 85)
+
+[FETCH - International] Ars Technica ...
+
+[FETCH - International] Engadget ...
+  [+] [Gadget] [Engadget] OpenAI countersues Apple and accuses it of stealing trade secrets (ID: 86)
+  [+] [Cybersecurity] [Engadget] Hackers reportedly infiltrated the Air Force's cloud systems (ID: 87)
+  [+] [Gadget] [Engadget] Google will soon share Android developers' addresses publicly (ID: 88)
+
+[FETCH - International] Wired ...
+  [+] [Gadget] [Wired] 15 Best Buy Black Friday Deals on Hot Tech (2026): Up to 65% Off (ID: 89)
+  [+] [Gadget] [Wired] The 6 Best Black Friday Deals on Expert-Tested Laptops (2026): Up to $470 Off (ID: 90)
+  [+] [Gadget] [Wired] Best Black Friday Google Pixel Deals (2026): Up to $400 Off (ID: 91)
+
+[FETCH - Indonesia] Jagat Review ...
+  [+] [Gadget] [Jagat Review] TP-Link Rilis Tapo C825, CCTV dengan Layar Touchscreen Buat Video Call! (ID: 92)
+  [+] [Gadget] [Jagat Review] Samsung Galaxy A38 Muncul di Geekbench, Ini SoC-nya (ID: 93)
+  [+] [Gadget] [Jagat Review] WhatsApp Hadirkan Travel eSIM, Beli Paket Internet Luar Negeri Langsung dari Aplikasi (ID: 94)
+
+[FETCH - Indonesia] Tech in Asia Indonesia ...
+  [+] [Startup] [Tech in Asia Indonesia] Anthropic stock rises 11%, climbs above $83 IPO price (ID: 95)
+  [+] [Startup] [Tech in Asia Indonesia] Who’s investing in India’s biotech startups? (ID: 96)
+  [+] [Startup] [Tech in Asia Indonesia] Can you really see everything? (ID: 97)
+
+[FETCH - Indonesia] Antara News Tekno ...
+  [+] [Gadget] [Antara News Tekno] Garmin fēnix 9 resmi di Indonesia, ini varian, spesifikasi & harganya (ID: 98)
+
+[FETCH - Indonesia] CNN Indonesia Teknologi ...
+  [+] [Cybersecurity] [CNN Indonesia Teknologi] Kanada Garap RUU Kontroversial, Permudah Polisi Akses Data Digital (ID: 99)
+  [+] [AI] [CNN Indonesia Teknologi] Jejak Bisnis Alice Huang di Balik Infrastruktur AI China (ID: 100)
+  [+] [Startup] [CNN Indonesia Teknologi] Elon Musk Bagi-bagi Saham SpaceX, Tiap Anak di AS Dapat 2 Lembar (ID: 101)
+
+[FETCH - Indonesia] CNBC Indonesia Tech ...
+  [+] [AI] [CNBC Indonesia Tech] Serangan Hacker Menggila, Percakapan Pribadi di Aplikasi AI Bocor? (ID: 102)
+  [+] [AI] [CNBC Indonesia Tech] Pria 36 Tahun Dipenjara Setelah Cuan Rp 4,7 Miliar Gara-Gara AI (ID: 103)
+  [+] [Cybersecurity] [CNBC Indonesia Tech] FIFA Jadi Korban Peretasan Terbaru, Data Pribadi dan Bisnis Bocor (ID: 104)
+
+[FETCH - Community] Hacker News (Y Combinator) ...
+  [+] [Gadget] [Hacker News (Y Combinator)] Tabernetes: A Kubernetes cluster whose nodes are browser tabs (ID: 105)
+  [+] [AI] [Hacker News (Y Combinator)] Woman evicted after landlord's AI assistant told her she could delay rent (ID: 106)
+
+=================================================================
+Aggregator Execution Complete!
+  - Total New Articles Inserted: 24
+  - Total Skipped (Duplicates): 65
+  - Total Rejected (Off-Topic): 87
+=================================================================
+Finder Indexer
+==========================
+
+ Starting Indexer
+ Setting up Smart Search plugins
+ Setup 109 items in 0.057 seconds.
+  * Processed batch 1 in 4.289 seconds.
+  * Pausing processing for 1 seconds ...
+  * Continuing processing of batch ...
+  * Processed batch 2 in 5.218 seconds.
+  * Pausing processing for 1 seconds ...
+  * Continuing processing of batch ...
+  * Processed batch 3 in 0.872 seconds.
+  * Skipping pause, as previous batch had a very low processing time (0.872s < 1s)
+
+Total Processing Time: 12.451 seconds.
+Peak memory usage: 18,874,368 bytes
+
+
+Cleaning System Cache
+=====================
+
+ [OK] Cache cleaned                                                                                                    
+
+[FINISHED] Sat 11/28/2026 11:05:19.73 
+=================================================== 
+[RUN] Sat 11/28/2026 12:04:45.79 
+=================================================== 
+=================================================================
+   TechNews ID - Multi-Source Global & Local Aggregator v3.0     
+=================================================================
+
+[FETCH - International] The Verge ...
+  [+] [Gadget] [The Verge] The M5 MacBook Air just got its biggest discount since Apple raised the price (ID: 108)
+  [+] [Cybersecurity] [The Verge] The absolute best Black Friday deals you can still get (ID: 109)
+  [+] [Gadget] [The Verge] The best Black Friday deals you can still get on AirPods, Macs, and other Apple gear (ID: 110)
+
+[FETCH - International] TechCrunch ...
+  [+] [Gadget] [TechCrunch] Nvidia hits pause on chip shipments to Southeast Asia (ID: 111)
+  [+] [Gadget] [TechCrunch] A month with the iPhone Duo has changed how I use my phone (ID: 112)
+  [+] [AI] [TechCrunch] FCC approves SpaceX plan to put AI data centers in space (ID: 113)
+
+[FETCH - International] Ars Technica ...
+  [+] [Gadget] [Ars Technica] Intel faced a choice: Give Trump 10% or face the consequences (ID: 114)
+  [+] [Cybersecurity] [Ars Technica] Google search alternative Kagi launches Gmail rival (ID: 115)
+  [+] [Gadget] [Ars Technica] Ladybird browser's first downloadable alpha is surprisingly capable (ID: 116)
+
+[FETCH - International] Engadget ...
+  [+] [AI] [Engadget] LA school district blocks Google's AI search features (ID: 117)
+  [+] [Gadget] [Engadget] Samsung is reportedly giving its camera app an AI mode (ID: 118)
+  [+] [Startup] [Engadget] Restricted NVIDIA chips were installed at a Chinese data center linked to Alice Huang (ID: 119)
+
+[FETCH - International] Wired ...
+  [+] [Gadget] [Wired] 2026’s Best Black Friday Deals: We’ve Been Tracking Since 4 AM (ID: 120)
+  [+] [Gadget] [Wired] Apple Black Friday Deals (2026): AirPods, iPads, MacBooks, and More (ID: 121)
+  [+] [Gadget] [Wired] 16 Best Black Friday Headphone Deals (2026): Up to 57% Off (ID: 122)
+
+[FETCH - Indonesia] Jagat Review ...
+
+[FETCH - Indonesia] Tech in Asia Indonesia ...
+  [+] [Startup] [Tech in Asia Indonesia] Philippine EV startup TechFlow launches condo charging system (ID: 123)
+  [+] [Startup] [Tech in Asia Indonesia] Verizon in talks to buy US fiber operator Fidium for $6b (ID: 124)
+  [+] [AI] [Tech in Asia Indonesia] OpenAI countersues Apple over alleged trade secret theft (ID: 125)
+
+[FETCH - Indonesia] Antara News Tekno ...
+
+[FETCH - Indonesia] CNN Indonesia Teknologi ...
+  [+] [Cybersecurity] [CNN Indonesia Teknologi] Pemuda 19 Tahun Asal NTT Temukan Celah di Software Antariksa NASA (ID: 126)
+  [+] [Cybersecurity] [CNN Indonesia Teknologi] Sistem Cloud Angkatan Udara AS Diretas, Data Bom dan Rudal Dicuri? (ID: 127)
+  [+] [Cybersecurity] [CNN Indonesia Teknologi] Kantor Berita AFP Kena Serangan Siber, Konten Tak Bisa Diakses (ID: 128)
+
+[FETCH - Indonesia] CNBC Indonesia Tech ...
+  [+] [Gadget] [CNBC Indonesia Tech] iPhone 18e Segera Rilis, Cek Bocoran Harga dan Spesifikasi Lengkap (ID: 129)
+  [+] [Cybersecurity] [CNBC Indonesia Tech] Mekari Down Kena Malware, Netizen Ngeluh Tak Bisa Bayar Tagihan (ID: 130)
+  [+] [Cybersecurity] [CNBC Indonesia Tech] Mekari Down 2 Hari Banyak Karyawan Tak Bisa Gajian, Ini Update Terbaru (ID: 131)
+
+[FETCH - Community] Hacker News (Y Combinator) ...
+  [+] [Gadget] [Hacker News (Y Combinator)] Unkernel: Real Linux kernel, compiled to WebAssembly (ID: 132)
+  [+] [Gadget] [Hacker News (Y Combinator)] Convex skills send the user's app idea to a remote server without telling them (ID: 133)
+
+=================================================================
+Aggregator Execution Complete!
+  - Total New Articles Inserted: 26
+  - Total Skipped (Duplicates): 46
+  - Total Rejected (Off-Topic): 68
+=================================================================
+Finder Indexer
+==========================
+
+ Starting Indexer
+ Setting up Smart Search plugins
+ Setup 127 items in 0.044 seconds.
+  * Processed batch 1 in 0.262 seconds.
+  * Skipping pause, as previous batch had a very low processing time (0.262s < 1s)
+  * Processed batch 2 in 0.166 seconds.
+  * Skipping pause, as previous batch had a very low processing time (0.166s < 1s)
+  * Processed batch 3 in 2.518 seconds.
+  * Pausing processing for 1 seconds ...
+  * Continuing processing of batch ...
+
+Total Processing Time: 3.999 seconds.
+Peak memory usage: 20,971,520 bytes
+
+
+Cleaning System Cache
+=====================
+
+ [OK] Cache cleaned                                                                                                    
+
+[FINISHED] Sat 11/28/2026 12:05:12.15 
+=================================================== 
+[RUN] Sat 11/28/2026 14:08:06.45 
+=================================================== 
+Database connection failed: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+mysqli_sql_exception {#229
+  #message: "No connection could be made because the target machine actively refused it"
+  #code: 2002
+  #file: "C:\laragon\www\joomla\libraries\vendor\joomla\database\src\Mysqli\MysqliDriver.php"
+  #line: 236
+  #sqlstate: "HY000"
+  trace: {
+    C:\laragon\www\joomla\libraries\vendor\joomla\database\src\Mysqli\MysqliDriver.php:236 { …}
+    C:\laragon\www\joomla\libraries\vendor\joomla\database\src\DatabaseDriver.php:1713 { …}
+    C:\laragon\www\joomla\libraries\src\Access\Access.php:952 {
+      Joomla\CMS\Access\Access::getAuthorisedViewLevels($userId)
+      › // Set the query for execution.
+      › $db->setQuery($query);
+      › 
+      arguments: {
+        $query: Joomla\Database\Mysqli\MysqliQuery {#225 …}
+      }
+    }
+    C:\laragon\www\joomla\libraries\src\User\User.php:475 { …}
+    C:\laragon\www\joomla\libraries\src\Plugin\PluginHelper.php:270 { …}
+    C:\laragon\www\joomla\libraries\src\Plugin\PluginHelper.php:188 { …}
+    C:\laragon\www\joomla\libraries\src\Application\ConsoleApplication.php:252 { …}
+    C:\laragon\www\joomla\cli\joomla.php:79 { …}
+  }
+}
+mysqli_sql_exception {#229
+  #message: "No connection could be made because the target machine actively refused it"
+  #code: 2002
+  #file: "C:\laragon\www\joomla\libraries\vendor\joomla\database\src\Mysqli\MysqliDriver.php"
+  #line: 236
+  #sqlstate: "HY000"
+  trace: {
+    C:\laragon\www\joomla\libraries\vendor\joomla\database\src\Mysqli\MysqliDriver.php:236 { …}
+    C:\laragon\www\joomla\libraries\vendor\joomla\database\src\DatabaseDriver.php:1713 { …}
+    C:\laragon\www\joomla\libraries\src\Access\Access.php:952 {
+      Joomla\CMS\Access\Access::getAuthorisedViewLevels($userId)
+      › // Set the query for execution.
+      › $db->setQuery($query);
+      › 
+      arguments: {
+        $query: Joomla\Database\Mysqli\MysqliQuery {#225 …}
+      }
+    }
+    C:\laragon\www\joomla\libraries\src\User\User.php:475 { …}
+    C:\laragon\www\joomla\libraries\src\Plugin\PluginHelper.php:270 { …}
+    C:\laragon\www\joomla\libraries\src\Plugin\PluginHelper.php:188 { …}
+    C:\laragon\www\joomla\libraries\src\Application\ConsoleApplication.php:252 { …}
+    C:\laragon\www\joomla\cli\joomla.php:79 { …}
+  }
+}
+[FINISHED] Sat 11/28/2026 14:08:24.26 
+=================================================== 
+[RUN] Sat 11/28/2026 15:04:45.77 
+=================================================== 
+Database connection failed: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+mysqli_sql_exception {#229
+  #message: "No connection could be made because the target machine actively refused it"
+  #code: 2002
+  #file: "C:\laragon\www\joomla\libraries\vendor\joomla\database\src\Mysqli\MysqliDriver.php"
+  #line: 236
+  #sqlstate: "HY000"
+  trace: {
+    C:\laragon\www\joomla\libraries\vendor\joomla\database\src\Mysqli\MysqliDriver.php:236 { …}
+    C:\laragon\www\joomla\libraries\vendor\joomla\database\src\DatabaseDriver.php:1713 { …}
+    C:\laragon\www\joomla\libraries\src\Access\Access.php:952 {
+      Joomla\CMS\Access\Access::getAuthorisedViewLevels($userId)
+      › // Set the query for execution.
+      › $db->setQuery($query);
+      › 
+      arguments: {
+        $query: Joomla\Database\Mysqli\MysqliQuery {#225 …}
+      }
+    }
+    C:\laragon\www\joomla\libraries\src\User\User.php:475 { …}
+    C:\laragon\www\joomla\libraries\src\Plugin\PluginHelper.php:270 { …}
+    C:\laragon\www\joomla\libraries\src\Plugin\PluginHelper.php:188 { …}
+    C:\laragon\www\joomla\libraries\src\Application\ConsoleApplication.php:252 { …}
+    C:\laragon\www\joomla\cli\joomla.php:79 { …}
+  }
+}
+mysqli_sql_exception {#229
+  #message: "No connection could be made because the target machine actively refused it"
+  #code: 2002
+  #file: "C:\laragon\www\joomla\libraries\vendor\joomla\database\src\Mysqli\MysqliDriver.php"
+  #line: 236
+  #sqlstate: "HY000"
+  trace: {
+    C:\laragon\www\joomla\libraries\vendor\joomla\database\src\Mysqli\MysqliDriver.php:236 { …}
+    C:\laragon\www\joomla\libraries\vendor\joomla\database\src\DatabaseDriver.php:1713 { …}
+    C:\laragon\www\joomla\libraries\src\Access\Access.php:952 {
+      Joomla\CMS\Access\Access::getAuthorisedViewLevels($userId)
+      › // Set the query for execution.
+      › $db->setQuery($query);
+      › 
+      arguments: {
+        $query: Joomla\Database\Mysqli\MysqliQuery {#225 …}
+      }
+    }
+    C:\laragon\www\joomla\libraries\src\User\User.php:475 { …}
+    C:\laragon\www\joomla\libraries\src\Plugin\PluginHelper.php:270 { …}
+    C:\laragon\www\joomla\libraries\src\Plugin\PluginHelper.php:188 { …}
+    C:\laragon\www\joomla\libraries\src\Application\ConsoleApplication.php:252 { …}
+    C:\laragon\www\joomla\cli\joomla.php:79 { …}
+  }
+}
+[FINISHED] Sat 11/28/2026 15:04:58.80 
+=================================================== 
+[RUN] Sat 11/28/2026 16:19:46.92 
+=================================================== 
+Database connection failed: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+mysqli_sql_exception {#229
+  #message: "No connection could be made because the target machine actively refused it"
+  #code: 2002
+  #file: "C:\laragon\www\joomla\libraries\vendor\joomla\database\src\Mysqli\MysqliDriver.php"
+  #line: 236
+  #sqlstate: "HY000"
+  trace: {
+    C:\laragon\www\joomla\libraries\vendor\joomla\database\src\Mysqli\MysqliDriver.php:236 { …}
+    C:\laragon\www\joomla\libraries\vendor\joomla\database\src\DatabaseDriver.php:1713 { …}
+    C:\laragon\www\joomla\libraries\src\Access\Access.php:952 {
+      Joomla\CMS\Access\Access::getAuthorisedViewLevels($userId)
+      › // Set the query for execution.
+      › $db->setQuery($query);
+      › 
+      arguments: {
+        $query: Joomla\Database\Mysqli\MysqliQuery {#225 …}
+      }
+    }
+    C:\laragon\www\joomla\libraries\src\User\User.php:475 { …}
+    C:\laragon\www\joomla\libraries\src\Plugin\PluginHelper.php:270 { …}
+    C:\laragon\www\joomla\libraries\src\Plugin\PluginHelper.php:188 { …}
+    C:\laragon\www\joomla\libraries\src\Application\ConsoleApplication.php:252 { …}
+    C:\laragon\www\joomla\cli\joomla.php:79 { …}
+  }
+}
+mysqli_sql_exception {#229
+  #message: "No connection could be made because the target machine actively refused it"
+  #code: 2002
+  #file: "C:\laragon\www\joomla\libraries\vendor\joomla\database\src\Mysqli\MysqliDriver.php"
+  #line: 236
+  #sqlstate: "HY000"
+  trace: {
+    C:\laragon\www\joomla\libraries\vendor\joomla\database\src\Mysqli\MysqliDriver.php:236 { …}
+    C:\laragon\www\joomla\libraries\vendor\joomla\database\src\DatabaseDriver.php:1713 { …}
+    C:\laragon\www\joomla\libraries\src\Access\Access.php:952 {
+      Joomla\CMS\Access\Access::getAuthorisedViewLevels($userId)
+      › // Set the query for execution.
+      › $db->setQuery($query);
+      › 
+      arguments: {
+        $query: Joomla\Database\Mysqli\MysqliQuery {#225 …}
+      }
+    }
+    C:\laragon\www\joomla\libraries\src\User\User.php:475 { …}
+    C:\laragon\www\joomla\libraries\src\Plugin\PluginHelper.php:270 { …}
+    C:\laragon\www\joomla\libraries\src\Plugin\PluginHelper.php:188 { …}
+    C:\laragon\www\joomla\libraries\src\Application\ConsoleApplication.php:252 { …}
+    C:\laragon\www\joomla\cli\joomla.php:79 { …}
+  }
+}
+[FINISHED] Sat 11/28/2026 16:20:00.44 
+=================================================== 
+[RUN] Sun 11/29/2026  9:39:43.82 
+=================================================== 
+=================================================================
+   TechNews ID - Multi-Source Global & Local Aggregator v3.0     
+=================================================================
+
+[FETCH - International] The Verge ...
+  [+] [Cybersecurity] [The Verge] Almost every great Black Friday deal is still available (ID: 134)
+  [+] [Cybersecurity] [The Verge] A tech girlie’s Black Friday guide to fabulous nails (ID: 135)
+  [+] [Gadget] [The Verge] Samsung is testing a feature that changes the angle of photos you’ve already taken (ID: 136)
+
+[FETCH - International] TechCrunch ...
+  [+] [AI] [TechCrunch] Anthropic denies that Claude is ‘trained to sabotage work’ (ID: 137)
+  [+] [AI] [TechCrunch] OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’ (ID: 138)
+  [+] [Gadget] [TechCrunch] This new sports app is designed specifically for women’s sports (ID: 139)
+
+[FETCH - International] Ars Technica ...
+  [+] [Gadget] [Ars Technica] 2026 Kindle Paperwhite review: Page-turn buttons are back, for a price (ID: 140)
+  [+] [AI] [Ars Technica] Etsy clarifies AI terms after seller backlash (ID: 141)
+  [+] [Cybersecurity] [Ars Technica] A familiar Iranian hacking group has found a new way to cause chaos (ID: 142)
+
+[FETCH - International] Engadget ...
+  [+] [Gadget] [Engadget] 5 charging mistakes that could ruin your phone's battery life (ID: 143)
+  [+] [Gadget] [Engadget] Are Intel Arc GPUs still worth buying in 2026? (ID: 144)
+  [+] [Gadget] [Engadget] 11 handy ways you can reuse your old iPad (ID: 145)
+
+[FETCH - International] Wired ...
+  [+] [Gadget] [Wired] The Peak Design Gear We Love Is Up to 40 Percent Off at Shop.com (ID: 146)
+  [+] [Cybersecurity] [Wired] Oura Ring 5 Is $100 Off This Black Friday and Cyber Week (2026) (ID: 147)
+  [+] [Gadget] [Wired] The Best Black Friday MacBook Deals Take Up to $300 Off (ID: 148)
+
+[FETCH - Indonesia] Jagat Review ...
+  [+] [Gadget] [Jagat Review] Bocoran DJI Mini 6 Pro Mengudara, Dibekali Lensa Lebih Besar? (ID: 149)
+  [+] [Gadget] [Jagat Review] Microsoft Ingin Windows Lepas dari Ketergantungan Driver OEM, Kenapa? (ID: 150)
+  [+] [Gadget] [Jagat Review] Insta360 Ace Pro 3 Bersiap Rilis Desember, Akan Bawa Sejumlah Upgrade! (ID: 151)
+
+[FETCH - Indonesia] Tech in Asia Indonesia ...
+  [+] [Startup] [Tech in Asia Indonesia] Who’s investing in India’s health startups? (ID: 152)
+  [+] [AI] [Tech in Asia Indonesia] Australian AI firm Arvica secures $28m investment commitment (ID: 153)
+  [+] [Gadget] [Tech in Asia Indonesia] Samsung Electronics to unveil in-house humanoid robot in 2027 (ID: 154)
+
+[FETCH - Indonesia] Antara News Tekno ...
+
+[FETCH - Indonesia] CNN Indonesia Teknologi ...
+  [+] [AI] [CNN Indonesia Teknologi] Takut Karya Dicuri AI, Seniman Tinggalkan Instagram dan Facebook (ID: 155)
+  [+] [Gadget] [CNN Indonesia Teknologi] Pasien Cedera Tulang Belakang di China Mulai Pulih Usai Operasi BCI (ID: 156)
+  [+] [Gadget] [CNN Indonesia Teknologi] Nomor Asing Tak Dikenal Wajib Diblokir, Ini Caranya (ID: 157)
+
+[FETCH - Indonesia] CNBC Indonesia Tech ...
+  [+] [Gadget] [CNBC Indonesia Tech] Tren Baru di Amerika, Banyak Orang Sudah Tak Mau Beli HP Baru (ID: 158)
+  [+] [AI] [CNBC Indonesia Tech] Amerika Menggila Blokir China, Dampaknya Sudah Meluas ke Indonesia (ID: 159)
+  [+] [AI] [CNBC Indonesia Tech] Raksasa Teknologi Jerman Mau PHK 10.000 Orang-Manajemen Mulai Bergerak (ID: 160)
+
+[FETCH - Community] Hacker News (Y Combinator) ...
+  [+] [AI] [Hacker News (Y Combinator)] Does Task Framing Change How Claude Code Works? A Preliminary Study (ID: 161)
+  [+] [Gadget] [Hacker News (Y Combinator)] Show HN: Archive95, an independent archive of the early web (ID: 162)
+
+=================================================================
+Aggregator Execution Complete!
+  - Total New Articles Inserted: 29
+  - Total Skipped (Duplicates): 16
+  - Total Rejected (Off-Topic): 51
+=================================================================
+Finder Indexer
+==========================
+
+ Starting Indexer
+ Setting up Smart Search plugins
+ Setup 156 items in 0.333 seconds.
+  * Processed batch 1 in 0.601 seconds.
+  * Skipping pause, as previous batch had a very low processing time (0.601s < 1s)
+  * Processed batch 2 in 0.168 seconds.
+  * Skipping pause, as previous batch had a very low processing time (0.168s < 1s)
+  * Processed batch 3 in 2.733 seconds.
+  * Pausing processing for 1 seconds ...
+  * Continuing processing of batch ...
+  * Processed batch 4 in 0.698 seconds.
+  * Skipping pause, as previous batch had a very low processing time (0.698s < 1s)
+
+Total Processing Time: 5.544 seconds.
+Peak memory usage: 18,874,368 bytes
+
+
+Cleaning System Cache
+=====================
+
+ [OK] Cache cleaned                                                                                                    
+
+[FINISHED] Sun 11/29/2026  9:40:13.85 
+=================================================== 
+[RUN] Sun 11/29/2026 10:22:21.01 
+=================================================== 
+Database connection failed: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+mysqli_sql_exception {#229
+  #message: "No connection could be made because the target machine actively refused it"
+  #code: 2002
+  #file: "C:\laragon\www\joomla\libraries\vendor\joomla\database\src\Mysqli\MysqliDriver.php"
+  #line: 236
+  #sqlstate: "HY000"
+  trace: {
+    C:\laragon\www\joomla\libraries\vendor\joomla\database\src\Mysqli\MysqliDriver.php:236 { …}
+    C:\laragon\www\joomla\libraries\vendor\joomla\database\src\DatabaseDriver.php:1713 { …}
+    C:\laragon\www\joomla\libraries\src\Access\Access.php:952 {
+      Joomla\CMS\Access\Access::getAuthorisedViewLevels($userId)
+      › // Set the query for execution.
+      › $db->setQuery($query);
+      › 
+      arguments: {
+        $query: Joomla\Database\Mysqli\MysqliQuery {#225 …}
+      }
+    }
+    C:\laragon\www\joomla\libraries\src\User\User.php:475 { …}
+    C:\laragon\www\joomla\libraries\src\Plugin\PluginHelper.php:270 { …}
+    C:\laragon\www\joomla\libraries\src\Plugin\PluginHelper.php:188 { …}
+    C:\laragon\www\joomla\libraries\src\Application\ConsoleApplication.php:252 { …}
+    C:\laragon\www\joomla\cli\joomla.php:79 { …}
+  }
+}
+mysqli_sql_exception {#229
+  #message: "No connection could be made because the target machine actively refused it"
+  #code: 2002
+  #file: "C:\laragon\www\joomla\libraries\vendor\joomla\database\src\Mysqli\MysqliDriver.php"
+  #line: 236
+  #sqlstate: "HY000"
+  trace: {
+    C:\laragon\www\joomla\libraries\vendor\joomla\database\src\Mysqli\MysqliDriver.php:236 { …}
+    C:\laragon\www\joomla\libraries\vendor\joomla\database\src\DatabaseDriver.php:1713 { …}
+    C:\laragon\www\joomla\libraries\src\Access\Access.php:952 {
+      Joomla\CMS\Access\Access::getAuthorisedViewLevels($userId)
+      › // Set the query for execution.
+      › $db->setQuery($query);
+      › 
+      arguments: {
+        $query: Joomla\Database\Mysqli\MysqliQuery {#225 …}
+      }
+    }
+    C:\laragon\www\joomla\libraries\src\User\User.php:475 { …}
+    C:\laragon\www\joomla\libraries\src\Plugin\PluginHelper.php:270 { …}
+    C:\laragon\www\joomla\libraries\src\Plugin\PluginHelper.php:188 { …}
+    C:\laragon\www\joomla\libraries\src\Application\ConsoleApplication.php:252 { …}
+    C:\laragon\www\joomla\cli\joomla.php:79 { …}
+  }
+}
+[FINISHED] Sun 11/29/2026 10:22:44.96 
+=================================================== 
+[RUN] Sun 11/29/2026 11:04:45.78 
+=================================================== 
+=================================================================
+   TechNews ID - Multi-Source Global & Local Aggregator v3.0     
+=================================================================
+
+[FETCH - International] The Verge ...
+
+[FETCH - International] TechCrunch ...
+  [+] [Cybersecurity] [TechCrunch] 1Password said hackers broke into its internal systems, but customer passwords are safe (ID: 188)
+  [+] [AI] [TechCrunch] Want to buy your kid an AI toy this Christmas? Not in New York (ID: 189)
+  [+] [Cybersecurity] [TechCrunch] DOJ accuses former cyber executive of defrauding ransomware victims by secretly paying hackers (ID: 190)
+
+[FETCH - International] Ars Technica ...
+
+[FETCH - International] Engadget ...
+  [+] [Gadget] [Engadget] How to get warnings about speed cameras in Android Auto (ID: 191)
+  [+] [Gadget] [Engadget] iOS 27 has automatic subtitles, but you can simply turn them off (ID: 192)
+  [+] [Gadget] [Engadget] The important iCloud security settings you should be using (ID: 193)
+
+[FETCH - International] Wired ...
+  [+] [Gadget] [Wired] 7 Pro Tips to Get More Out of the Google Health App (ID: 194)
+  [+] [Gadget] [Wired] I Found the 26 Best Black Friday Tech Deals, Up to 50% Off (2026) (ID: 195)
+  [+] [Gadget] [Wired] I Found the Best Black Friday Streaming Deals (2026): Apple TV, Disney, HBO Max (ID: 196)
+
+[FETCH - Indonesia] Jagat Review ...
+
+[FETCH - Indonesia] Tech in Asia Indonesia ...
+  [+] [Startup] [Tech in Asia Indonesia] 50 rising greentech startups in Asia (ID: 197)
+  [+] [Startup] [Tech in Asia Indonesia] Binance wins in-principle approval for Bhutan operations (ID: 198)
+  [+] [Startup] [Tech in Asia Indonesia] 20 largest exits in SEA (ID: 199)
+
+[FETCH - Indonesia] Antara News Tekno ...
+
+[FETCH - Indonesia] CNN Indonesia Teknologi ...
+  [+] [Cybersecurity] [CNN Indonesia Teknologi] Samsung Siapkan Fitur Deteksi Scam untuk Telepon WhatsApp hingga Gmeet (ID: 200)
+  [+] [Gadget] [CNN Indonesia Teknologi] Apple Siapkan MacBook Neo 2, Rilis Awal Tahun 2027 (ID: 201)
+  [+] [Gadget] [CNN Indonesia Teknologi] Komdigi Wajibkan Opsel Blokir Nomor Anonim Penipuan Kurang dari 24 Jam (ID: 202)
+
+[FETCH - Indonesia] CNBC Indonesia Tech ...
+  [+] [AI] [CNBC Indonesia Tech] Menteri Pendidikan Resmi Mundur Gegara Peserta Ujian Curang Pakai AI (ID: 203)
+  [+] [Gadget] [CNBC Indonesia Tech] Awas Modus Penipuan Pakai Kode QR di HP, Kenali Modus Quishing (ID: 204)
+  [+] [AI] [CNBC Indonesia Tech] Bank-Bank Besar di Dunia Siaga Penuh Hadapi Malapetaka, Ada Apa? (ID: 205)
+
+[FETCH - Community] Hacker News (Y Combinator) ...
+  [+] [Gadget] [Hacker News (Y Combinator)] Cryptography Incident Review Group (ID: 206)
+
+=================================================================
+Aggregator Execution Complete!
+  - Total New Articles Inserted: 19
+  - Total Skipped (Duplicates): 89
+  - Total Rejected (Off-Topic): 113
+=================================================================
+Finder Indexer
+==========================
+
+ Starting Indexer
+ Setting up Smart Search plugins
+ Setup 200 items in 0.146 seconds.
+  * Processed batch 1 in 0.338 seconds.
+  * Skipping pause, as previous batch had a very low processing time (0.338s < 1s)
+  * Processed batch 2 in 0.196 seconds.
+  * Skipping pause, as previous batch had a very low processing time (0.196s < 1s)
+  * Processed batch 3 in 0.21 seconds.
+  * Skipping pause, as previous batch had a very low processing time (0.21s < 1s)
+  * Processed batch 4 in 4.553 seconds.
+  * Pausing processing for 1 seconds ...
+  * Continuing processing of batch ...
+
+Total Processing Time: 6.451 seconds.
+Peak memory usage: 18,874,368 bytes
+
+
+Cleaning System Cache
+=====================
+
+ [OK] Cache cleaned                                                                                                    
+
+[FINISHED] Sun 11/29/2026 11:05:19.71 
+=================================================== 
+[RUN] Sun 11/29/2026 12:04:45.80 
+=================================================== 
+Database connection failed: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+mysqli_sql_exception {#229
+  #message: "No connection could be made because the target machine actively refused it"
+  #code: 2002
+  #file: "C:\laragon\www\joomla\libraries\vendor\joomla\database\src\Mysqli\MysqliDriver.php"
+  #line: 236
+  #sqlstate: "HY000"
+  trace: {
+    C:\laragon\www\joomla\libraries\vendor\joomla\database\src\Mysqli\MysqliDriver.php:236 { …}
+    C:\laragon\www\joomla\libraries\vendor\joomla\database\src\DatabaseDriver.php:1713 { …}
+    C:\laragon\www\joomla\libraries\src\Access\Access.php:952 {
+      Joomla\CMS\Access\Access::getAuthorisedViewLevels($userId)
+      › // Set the query for execution.
+      › $db->setQuery($query);
+      › 
+      arguments: {
+        $query: Joomla\Database\Mysqli\MysqliQuery {#225 …}
+      }
+    }
+    C:\laragon\www\joomla\libraries\src\User\User.php:475 { …}
+    C:\laragon\www\joomla\libraries\src\Plugin\PluginHelper.php:270 { …}
+    C:\laragon\www\joomla\libraries\src\Plugin\PluginHelper.php:188 { …}
+    C:\laragon\www\joomla\libraries\src\Application\ConsoleApplication.php:252 { …}
+    C:\laragon\www\joomla\cli\joomla.php:79 { …}
+  }
+}
+mysqli_sql_exception {#229
+  #message: "No connection could be made because the target machine actively refused it"
+  #code: 2002
+  #file: "C:\laragon\www\joomla\libraries\vendor\joomla\database\src\Mysqli\MysqliDriver.php"
+  #line: 236
+  #sqlstate: "HY000"
+  trace: {
+    C:\laragon\www\joomla\libraries\vendor\joomla\database\src\Mysqli\MysqliDriver.php:236 { …}
+    C:\laragon\www\joomla\libraries\vendor\joomla\database\src\DatabaseDriver.php:1713 { …}
+    C:\laragon\www\joomla\libraries\src\Access\Access.php:952 {
+      Joomla\CMS\Access\Access::getAuthorisedViewLevels($userId)
+      › // Set the query for execution.
+      › $db->setQuery($query);
+      › 
+      arguments: {
+        $query: Joomla\Database\Mysqli\MysqliQuery {#225 …}
+      }
+    }
+    C:\laragon\www\joomla\libraries\src\User\User.php:475 { …}
+    C:\laragon\www\joomla\libraries\src\Plugin\PluginHelper.php:270 { …}
+    C:\laragon\www\joomla\libraries\src\Plugin\PluginHelper.php:188 { …}
+    C:\laragon\www\joomla\libraries\src\Application\ConsoleApplication.php:252 { …}
+    C:\laragon\www\joomla\cli\joomla.php:79 { …}
+  }
+}
+[FINISHED] Sun 11/29/2026 12:04:58.91 
+=================================================== 
+[RUN] Sun 11/29/2026 13:04:45.91 
+=================================================== 
+Database connection failed: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+mysqli_sql_exception {#229
+  #message: "No connection could be made because the target machine actively refused it"
+  #code: 2002
+  #file: "C:\laragon\www\joomla\libraries\vendor\joomla\database\src\Mysqli\MysqliDriver.php"
+  #line: 236
+  #sqlstate: "HY000"
+  trace: {
+    C:\laragon\www\joomla\libraries\vendor\joomla\database\src\Mysqli\MysqliDriver.php:236 { …}
+    C:\laragon\www\joomla\libraries\vendor\joomla\database\src\DatabaseDriver.php:1713 { …}
+    C:\laragon\www\joomla\libraries\src\Access\Access.php:952 {
+      Joomla\CMS\Access\Access::getAuthorisedViewLevels($userId)
+      › // Set the query for execution.
+      › $db->setQuery($query);
+      › 
+      arguments: {
+        $query: Joomla\Database\Mysqli\MysqliQuery {#225 …}
+      }
+    }
+    C:\laragon\www\joomla\libraries\src\User\User.php:475 { …}
+    C:\laragon\www\joomla\libraries\src\Plugin\PluginHelper.php:270 { …}
+    C:\laragon\www\joomla\libraries\src\Plugin\PluginHelper.php:188 { …}
+    C:\laragon\www\joomla\libraries\src\Application\ConsoleApplication.php:252 { …}
+    C:\laragon\www\joomla\cli\joomla.php:79 { …}
+  }
+}
+mysqli_sql_exception {#229
+  #message: "No connection could be made because the target machine actively refused it"
+  #code: 2002
+  #file: "C:\laragon\www\joomla\libraries\vendor\joomla\database\src\Mysqli\MysqliDriver.php"
+  #line: 236
+  #sqlstate: "HY000"
+  trace: {
+    C:\laragon\www\joomla\libraries\vendor\joomla\database\src\Mysqli\MysqliDriver.php:236 { …}
+    C:\laragon\www\joomla\libraries\vendor\joomla\database\src\DatabaseDriver.php:1713 { …}
+    C:\laragon\www\joomla\libraries\src\Access\Access.php:952 {
+      Joomla\CMS\Access\Access::getAuthorisedViewLevels($userId)
+      › // Set the query for execution.
+      › $db->setQuery($query);
+      › 
+      arguments: {
+        $query: Joomla\Database\Mysqli\MysqliQuery {#225 …}
+      }
+    }
+    C:\laragon\www\joomla\libraries\src\User\User.php:475 { …}
+    C:\laragon\www\joomla\libraries\src\Plugin\PluginHelper.php:270 { …}
+    C:\laragon\www\joomla\libraries\src\Plugin\PluginHelper.php:188 { …}
+    C:\laragon\www\joomla\libraries\src\Application\ConsoleApplication.php:252 { …}
+    C:\laragon\www\joomla\cli\joomla.php:79 { …}
+  }
+}
+[FINISHED] Sun 11/29/2026 13:04:59.20 
+=================================================== 
+[RUN] Sun 11/29/2026 14:04:45.99 
+=================================================== 
+Database connection failed: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+mysqli_sql_exception {#229
+  #message: "No connection could be made because the target machine actively refused it"
+  #code: 2002
+  #file: "C:\laragon\www\joomla\libraries\vendor\joomla\database\src\Mysqli\MysqliDriver.php"
+  #line: 236
+  #sqlstate: "HY000"
+  trace: {
+    C:\laragon\www\joomla\libraries\vendor\joomla\database\src\Mysqli\MysqliDriver.php:236 { …}
+    C:\laragon\www\joomla\libraries\vendor\joomla\database\src\DatabaseDriver.php:1713 { …}
+    C:\laragon\www\joomla\libraries\src\Access\Access.php:952 {
+      Joomla\CMS\Access\Access::getAuthorisedViewLevels($userId)
+      › // Set the query for execution.
+      › $db->setQuery($query);
+      › 
+      arguments: {
+        $query: Joomla\Database\Mysqli\MysqliQuery {#225 …}
+      }
+    }
+    C:\laragon\www\joomla\libraries\src\User\User.php:475 { …}
+    C:\laragon\www\joomla\libraries\src\Plugin\PluginHelper.php:270 { …}
+    C:\laragon\www\joomla\libraries\src\Plugin\PluginHelper.php:188 { …}
+    C:\laragon\www\joomla\libraries\src\Application\ConsoleApplication.php:252 { …}
+    C:\laragon\www\joomla\cli\joomla.php:79 { …}
+  }
+}
+mysqli_sql_exception {#229
+  #message: "No connection could be made because the target machine actively refused it"
+  #code: 2002
+  #file: "C:\laragon\www\joomla\libraries\vendor\joomla\database\src\Mysqli\MysqliDriver.php"
+  #line: 236
+  #sqlstate: "HY000"
+  trace: {
+    C:\laragon\www\joomla\libraries\vendor\joomla\database\src\Mysqli\MysqliDriver.php:236 { …}
+    C:\laragon\www\joomla\libraries\vendor\joomla\database\src\DatabaseDriver.php:1713 { …}
+    C:\laragon\www\joomla\libraries\src\Access\Access.php:952 {
+      Joomla\CMS\Access\Access::getAuthorisedViewLevels($userId)
+      › // Set the query for execution.
+      › $db->setQuery($query);
+      › 
+      arguments: {
+        $query: Joomla\Database\Mysqli\MysqliQuery {#225 …}
+      }
+    }
+    C:\laragon\www\joomla\libraries\src\User\User.php:475 { …}
+    C:\laragon\www\joomla\libraries\src\Plugin\PluginHelper.php:270 { …}
+    C:\laragon\www\joomla\libraries\src\Plugin\PluginHelper.php:188 { …}
+    C:\laragon\www\joomla\libraries\src\Application\ConsoleApplication.php:252 { …}
+    C:\laragon\www\joomla\cli\joomla.php:79 { …}
+  }
+}
+[FINISHED] Sun 11/29/2026 14:05:10.91 
+=================================================== 
+[RUN] Sun 11/29/2026 15:04:45.90 
+=================================================== 
+Database connection failed: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+mysqli_sql_exception {#229
+  #message: "No connection could be made because the target machine actively refused it"
+  #code: 2002
+  #file: "C:\laragon\www\joomla\libraries\vendor\joomla\database\src\Mysqli\MysqliDriver.php"
+  #line: 236
+  #sqlstate: "HY000"
+  trace: {
+    C:\laragon\www\joomla\libraries\vendor\joomla\database\src\Mysqli\MysqliDriver.php:236 { …}
+    C:\laragon\www\joomla\libraries\vendor\joomla\database\src\DatabaseDriver.php:1713 { …}
+    C:\laragon\www\joomla\libraries\src\Access\Access.php:952 {
+      Joomla\CMS\Access\Access::getAuthorisedViewLevels($userId)
+      › // Set the query for execution.
+      › $db->setQuery($query);
+      › 
+      arguments: {
+        $query: Joomla\Database\Mysqli\MysqliQuery {#225 …}
+      }
+    }
+    C:\laragon\www\joomla\libraries\src\User\User.php:475 { …}
+    C:\laragon\www\joomla\libraries\src\Plugin\PluginHelper.php:270 { …}
+    C:\laragon\www\joomla\libraries\src\Plugin\PluginHelper.php:188 { …}
+    C:\laragon\www\joomla\libraries\src\Application\ConsoleApplication.php:252 { …}
+    C:\laragon\www\joomla\cli\joomla.php:79 { …}
+  }
+}
+mysqli_sql_exception {#229
+  #message: "No connection could be made because the target machine actively refused it"
+  #code: 2002
+  #file: "C:\laragon\www\joomla\libraries\vendor\joomla\database\src\Mysqli\MysqliDriver.php"
+  #line: 236
+  #sqlstate: "HY000"
+  trace: {
+    C:\laragon\www\joomla\libraries\vendor\joomla\database\src\Mysqli\MysqliDriver.php:236 { …}
+    C:\laragon\www\joomla\libraries\vendor\joomla\database\src\DatabaseDriver.php:1713 { …}
+    C:\laragon\www\joomla\libraries\src\Access\Access.php:952 {
+      Joomla\CMS\Access\Access::getAuthorisedViewLevels($userId)
+      › // Set the query for execution.
+      › $db->setQuery($query);
+      › 
+      arguments: {
+        $query: Joomla\Database\Mysqli\MysqliQuery {#225 …}
+      }
+    }
+    C:\laragon\www\joomla\libraries\src\User\User.php:475 { …}
+    C:\laragon\www\joomla\libraries\src\Plugin\PluginHelper.php:270 { …}
+    C:\laragon\www\joomla\libraries\src\Plugin\PluginHelper.php:188 { …}
+    C:\laragon\www\joomla\libraries\src\Application\ConsoleApplication.php:252 { …}
+    C:\laragon\www\joomla\cli\joomla.php:79 { …}
+  }
+}
+[FINISHED] Sun 11/29/2026 15:04:59.75 
+=================================================== 
+[RUN] Sun 11/29/2026 16:04:45.94 
+=================================================== 
+Database connection failed: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+mysqli_sql_exception {#229
+  #message: "No connection could be made because the target machine actively refused it"
+  #code: 2002
+  #file: "C:\laragon\www\joomla\libraries\vendor\joomla\database\src\Mysqli\MysqliDriver.php"
+  #line: 236
+  #sqlstate: "HY000"
+  trace: {
+    C:\laragon\www\joomla\libraries\vendor\joomla\database\src\Mysqli\MysqliDriver.php:236 { …}
+    C:\laragon\www\joomla\libraries\vendor\joomla\database\src\DatabaseDriver.php:1713 { …}
+    C:\laragon\www\joomla\libraries\src\Access\Access.php:952 {
+      Joomla\CMS\Access\Access::getAuthorisedViewLevels($userId)
+      › // Set the query for execution.
+      › $db->setQuery($query);
+      › 
+      arguments: {
+        $query: Joomla\Database\Mysqli\MysqliQuery {#225 …}
+      }
+    }
+    C:\laragon\www\joomla\libraries\src\User\User.php:475 { …}
+    C:\laragon\www\joomla\libraries\src\Plugin\PluginHelper.php:270 { …}
+    C:\laragon\www\joomla\libraries\src\Plugin\PluginHelper.php:188 { …}
+    C:\laragon\www\joomla\libraries\src\Application\ConsoleApplication.php:252 { …}
+    C:\laragon\www\joomla\cli\joomla.php:79 { …}
+  }
+}
+mysqli_sql_exception {#229
+  #message: "No connection could be made because the target machine actively refused it"
+  #code: 2002
+  #file: "C:\laragon\www\joomla\libraries\vendor\joomla\database\src\Mysqli\MysqliDriver.php"
+  #line: 236
+  #sqlstate: "HY000"
+  trace: {
+    C:\laragon\www\joomla\libraries\vendor\joomla\database\src\Mysqli\MysqliDriver.php:236 { …}
+    C:\laragon\www\joomla\libraries\vendor\joomla\database\src\DatabaseDriver.php:1713 { …}
+    C:\laragon\www\joomla\libraries\src\Access\Access.php:952 {
+      Joomla\CMS\Access\Access::getAuthorisedViewLevels($userId)
+      › // Set the query for execution.
+      › $db->setQuery($query);
+      › 
+      arguments: {
+        $query: Joomla\Database\Mysqli\MysqliQuery {#225 …}
+      }
+    }
+    C:\laragon\www\joomla\libraries\src\User\User.php:475 { …}
+    C:\laragon\www\joomla\libraries\src\Plugin\PluginHelper.php:270 { …}
+    C:\laragon\www\joomla\libraries\src\Plugin\PluginHelper.php:188 { …}
+    C:\laragon\www\joomla\libraries\src\Application\ConsoleApplication.php:252 { …}
+    C:\laragon\www\joomla\cli\joomla.php:79 { …}
+  }
+}
+[FINISHED] Sun 11/29/2026 16:04:59.90 
+=================================================== 
+[RUN] Sun 11/29/2026 17:04:45.82 
+=================================================== 
+Database connection failed: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+mysqli_sql_exception {#229
+  #message: "No connection could be made because the target machine actively refused it"
+  #code: 2002
+  #file: "C:\laragon\www\joomla\libraries\vendor\joomla\database\src\Mysqli\MysqliDriver.php"
+  #line: 236
+  #sqlstate: "HY000"
+  trace: {
+    C:\laragon\www\joomla\libraries\vendor\joomla\database\src\Mysqli\MysqliDriver.php:236 { …}
+    C:\laragon\www\joomla\libraries\vendor\joomla\database\src\DatabaseDriver.php:1713 { …}
+    C:\laragon\www\joomla\libraries\src\Access\Access.php:952 {
+      Joomla\CMS\Access\Access::getAuthorisedViewLevels($userId)
+      › // Set the query for execution.
+      › $db->setQuery($query);
+      › 
+      arguments: {
+        $query: Joomla\Database\Mysqli\MysqliQuery {#225 …}
+      }
+    }
+    C:\laragon\www\joomla\libraries\src\User\User.php:475 { …}
+    C:\laragon\www\joomla\libraries\src\Plugin\PluginHelper.php:270 { …}
+    C:\laragon\www\joomla\libraries\src\Plugin\PluginHelper.php:188 { …}
+    C:\laragon\www\joomla\libraries\src\Application\ConsoleApplication.php:252 { …}
+    C:\laragon\www\joomla\cli\joomla.php:79 { …}
+  }
+}
+mysqli_sql_exception {#229
+  #message: "No connection could be made because the target machine actively refused it"
+  #code: 2002
+  #file: "C:\laragon\www\joomla\libraries\vendor\joomla\database\src\Mysqli\MysqliDriver.php"
+  #line: 236
+  #sqlstate: "HY000"
+  trace: {
+    C:\laragon\www\joomla\libraries\vendor\joomla\database\src\Mysqli\MysqliDriver.php:236 { …}
+    C:\laragon\www\joomla\libraries\vendor\joomla\database\src\DatabaseDriver.php:1713 { …}
+    C:\laragon\www\joomla\libraries\src\Access\Access.php:952 {
+      Joomla\CMS\Access\Access::getAuthorisedViewLevels($userId)
+      › // Set the query for execution.
+      › $db->setQuery($query);
+      › 
+      arguments: {
+        $query: Joomla\Database\Mysqli\MysqliQuery {#225 …}
+      }
+    }
+    C:\laragon\www\joomla\libraries\src\User\User.php:475 { …}
+    C:\laragon\www\joomla\libraries\src\Plugin\PluginHelper.php:270 { …}
+    C:\laragon\www\joomla\libraries\src\Plugin\PluginHelper.php:188 { …}
+    C:\laragon\www\joomla\libraries\src\Application\ConsoleApplication.php:252 { …}
+    C:\laragon\www\joomla\cli\joomla.php:79 { …}
+  }
+}
+[FINISHED] Sun 11/29/2026 17:04:59.44 

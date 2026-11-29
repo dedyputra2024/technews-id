@@ -1,0 +1,38 @@
+# Private Joomla configuration
+configuration.php
+remote_htaccess.txt
+
+# Joomla cache and logs
+/administrator/cache/*
+!/administrator/cache/index.html
+/cache/*
+!/cache/index.html
+/tmp/*
+!/tmp/index.html
+/logs/*
+!/logs/index.html
+
+# Large archives and temporary scripts
+*.zip
+*.bin
+*.tar.gz
+*.bak
+*~
+remote_fix_database.php
+fix_cyber_images.php
+fix_images_db.php
+clear_sessions.php
+test_pwd.php
+check_article.php
+check_article.py
+deploy_new_favicon.php
+deploy_polish_all.py
+upload_favicons_ftp.py
+upload_fixes.py
+preview_tabs.php
+render_favicons.php
+supersample_favicons.php
+generate_svgs.py
+test_svg_paths.php
+generate_og_banner.php
+generate_word_report.py

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#cc0000"/>
+  <!-- T in Crisp White -->
+  <path d="M11 17h20v7h-6.5v23h-7v-23h-6.5z" fill="#ffffff"/>
+  <!-- N in Crisp White with unified geometric diagonal -->
+  <path d="M33 17h6.5l7 17.5v-17.5h6.5v30h-6.5l-7-17.5v17.5h-6.5z" fill="#ffffff"/>
+</svg>

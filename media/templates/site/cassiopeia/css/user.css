@@ -1,0 +1,1019 @@
+/* ========================================================
+   TechNews ID - CNN International Inspired Editorial Theme
+   High-Contrast, Flat Editorial Grid, Crisp Typography
+======================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap');
+
+:root {
+  --cnn-black: #0c0c0c;
+  --cnn-nav-bg: #000000;
+  --cnn-red: #cc0000;
+  --cnn-red-hover: #a30000;
+  --cnn-text-main: #1f1f1f;
+  --cnn-text-muted: #595959;
+  --cnn-border: #e6e6e6;
+  --cnn-border-dark: #262626;
+  --cnn-bg-light: #f7f7f7;
+  --body-font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+body {
+  font-family: var(--body-font-family) !important;
+  color: var(--cnn-text-main);
+  background-color: #ffffff;
+  letter-spacing: -0.01em;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ========================================================
+   HEADER & NAVBAR (CNN Style Deep Black & Red Accent Line)
+======================================================== */
+.container-header {
+  background: var(--cnn-nav-bg) !important;
+  border-bottom: 3px solid var(--cnn-red) !important;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+  padding: 0.6rem 0 !important;
+}
+
+.brand-logo {
+  font-weight: 900;
+  letter-spacing: -1px;
+  font-size: 2.2rem;
+  color: #ffffff !important;
+  text-decoration: none !important;
+  display: inline-flex;
+  align-items: center;
+  line-height: 1;
+}
+
+.brand-logo span {
+  color: #ffffff !important;
+  background: none !important;
+  -webkit-text-fill-color: initial !important;
+  position: relative;
+}
+
+.brand-logo span::after {
+  content: 'ID';
+  background: var(--cnn-red);
+  color: #ffffff;
+  font-size: 0.85rem;
+  font-weight: 900;
+  padding: 0.15rem 0.45rem;
+  border-radius: 2px;
+  margin-left: 0.35rem;
+  vertical-align: middle;
+  letter-spacing: 0.5px;
+}
+
+.site-description {
+  color: #8c8c8c;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  margin-top: 0.35rem;
+}
+
+/* Top Navigation Menu */
+.container-header .mod-menu {
+  display: flex;
+  gap: 0.25rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.container-header .nav-link {
+  color: #d1d5db !important;
+  font-weight: 700;
+  font-size: 0.88rem;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  padding: 0.45rem 0.75rem !important;
+  border-radius: 0;
+  transition: color 0.15s ease, border-color 0.15s ease;
+  border-bottom: 2px solid transparent;
+}
+
+.container-header .nav-link:hover,
+.container-header .nav-item.active .nav-link {
+  color: #ffffff !important;
+  background: transparent !important;
+  border-bottom: 2px solid var(--cnn-red);
+}
+
+/* Header Search */
+.container-header .search .form-control {
+  background: #1f1f1f;
+  border: 1px solid #333333;
+  color: #ffffff;
+  border-radius: 4px;
+  font-size: 0.82rem;
+  padding: 0.35rem 0.75rem;
+}
+.container-header .search .form-control:focus {
+  border-color: var(--cnn-red);
+  outline: none;
+}
+
+label.finder,
+label[for*="mod-finder"],
+label[for*="searchword"],
+.header-search label,
+.mod-finder label,
+.container-header label,
+.search label,
+.error-page label.finder,
+.error-page .search label {
+  display: none !important;
+}
+
+/* Breadcrumbs (Hidden cleanly on homepage) */
+.view-featured .container-breadcrumbs,
+.view-featured .mod-breadcrumbs,
+.view-featured nav.mod-breadcrumbs__wrapper,
+.view-featured nav[aria-label="breadcrumbs"],
+.view-featured nav[aria-label="Breadcrumbs"],
+.view-featured .breadcrumb {
+  display: none !important;
+}
+
+.breadcrumb {
+  background: transparent;
+  padding: 0.85rem 0;
+  font-size: 0.8rem;
+  color: var(--cnn-text-muted);
+  border-bottom: 1px solid var(--cnn-border);
+  margin-bottom: 1.5rem;
+}
+.breadcrumb a {
+  color: var(--cnn-black);
+  text-decoration: none;
+  font-weight: 600;
+}
+.breadcrumb a:hover {
+  color: var(--cnn-red);
+}
+
+/* ========================================================
+   HEADLINE HERO (CNN Style Bold Lead Story)
+======================================================== */
+.items-leading {
+  width: 100%;
+  margin-bottom: 2rem;
+  border-bottom: 2px solid var(--cnn-black);
+  padding-bottom: 2rem;
+}
+
+.items-leading .leading-0 {
+  background: #ffffff;
+  border: none;
+  padding: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.items-leading .leading-0 .item-image {
+  margin-bottom: 1.25rem;
+}
+
+.items-leading .leading-0 .item-image img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 0;
+}
+
+.items-leading .leading-0 h2 {
+  font-size: 2.35rem;
+  font-weight: 900;
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+  margin-bottom: 0.85rem;
+}
+
+.items-leading .leading-0 h2 a {
+  color: var(--cnn-black);
+  text-decoration: none;
+}
+.items-leading .leading-0 h2 a:hover {
+  color: var(--cnn-red);
+}
+
+.items-leading .leading-0 p.lead {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #404040;
+  margin-bottom: 1rem;
+}
+
+/* ========================================================
+   EDITORIAL GRID (CNN Flat Clean Columns)
+======================================================== */
+.blog-items,
+.com-content-category-blog__items {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+  margin: 0;
+}
+
+.blog-item,
+.items-row .item {
+  width: 100% !important;
+  background: #ffffff;
+  border: none;
+  border-bottom: 1px solid var(--cnn-border);
+  border-radius: 0;
+  padding: 1.25rem 0;
+  margin-bottom: 0.5rem;
+  box-shadow: none !important;
+  transition: background 0.15s ease;
+}
+
+.blog-item:hover,
+.items-row .item:hover {
+  transform: none !important;
+  background: #fafafa;
+}
+
+.item-image img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 0 !important;
+}
+
+/* Headlines */
+.page-header h2,
+.blog-item h2 {
+  font-size: 1.25rem;
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  margin-bottom: 0.5rem;
+}
+
+.page-header h2 a,
+.blog-item h2 a {
+  color: var(--cnn-black);
+  text-decoration: none;
+}
+
+.page-header h2 a:hover,
+.blog-item h2 a:hover {
+  color: var(--cnn-red);
+}
+
+/* Category Badges (CNN Style Clean Red / Black Pills) */
+.category-name,
+.article-info .category-name a {
+  background: var(--cnn-black) !important;
+  color: #ffffff !important;
+  font-size: 0.72rem !important;
+  font-weight: 800 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.5px;
+  padding: 0.2rem 0.5rem !important;
+  border-radius: 2px !important;
+  text-decoration: none;
+}
+
+.category-name:hover,
+.article-info .category-name a:hover {
+  background: var(--cnn-red) !important;
+}
+
+/* Metadata Bar */
+.article-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  align-items: center;
+  font-size: 0.78rem;
+  color: var(--cnn-text-muted);
+  margin-bottom: 0.6rem;
+  padding: 0;
+  border: none;
+}
+
+/* Hide redundant created date, hits, and details label */
+.article-info .create,
+.article-info .hits,
+.article-info dt,
+.article-info .article-info-term {
+  display: none !important;
+}
+
+.article-info .createdby,
+.article-info .published {
+  display: inline-flex;
+  align-items: center;
+}
+
+/* Read More (CNN Sleek Red Outline Button) */
+.readmore {
+  margin-top: auto !important;
+  padding-top: 0.85rem;
+}
+.readmore a {
+  display: inline-flex !important;
+  align-items: center !important;
+  background: transparent !important;
+  color: var(--cnn-red) !important;
+  border: 1.5px solid var(--cnn-red) !important;
+  border-radius: 3px !important;
+  font-weight: 700 !important;
+  font-size: 0.76rem !important;
+  padding: 0.35rem 0.85rem !important;
+  text-decoration: none !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.5px !important;
+  transition: all 0.2s ease-in-out !important;
+}
+.readmore a::before {
+  display: none !important;
+  content: '' !important;
+}
+.readmore a span,
+.readmore a .icon-chevron-right,
+.readmore a [class*="icon-"] {
+  display: none !important;
+}
+.readmore a::after {
+  content: ' →' !important;
+  color: var(--cnn-red) !important;
+  font-weight: 800;
+  margin-left: 0.35rem;
+  transition: transform 0.2s ease-in-out;
+}
+.readmore a:hover {
+  background: var(--cnn-red) !important;
+  color: #ffffff !important;
+}
+.readmore a:hover::after {
+  color: #ffffff !important;
+  transform: translateX(4px);
+}
+
+.blog-item {
+  display: flex !important;
+  flex-direction: column !important;
+  height: 100% !important;
+}
+
+/* ========================================================
+   SIDEBAR (CNN "Top Stories / Trending" Layout)
+======================================================== */
+.container-sidebar-right .card {
+  border: none !important;
+  border-top: 3px solid var(--cnn-black) !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  background: #ffffff;
+  margin-bottom: 2.5rem;
+  padding: 0;
+}
+
+.container-sidebar-right .card-header {
+  background: transparent !important;
+  font-size: 1.15rem;
+  font-weight: 900;
+  color: var(--cnn-black);
+  text-transform: uppercase;
+  letter-spacing: -0.02em;
+  padding: 0.75rem 0 0.5rem 0 !important;
+  border: none !important;
+  border-bottom: 2px solid var(--cnn-red) !important;
+}
+
+.container-sidebar-right ul.mod-articlespopular,
+.container-sidebar-right ul.mod-articleslatest {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  counter-reset: cnn-counter;
+}
+
+.container-sidebar-right ul li {
+  position: relative;
+  padding: 0.85rem 0 0.85rem 2.2rem !important;
+  border-bottom: 1px solid var(--cnn-border) !important;
+  font-size: 0.92rem;
+  line-height: 1.35;
+  counter-increment: cnn-counter;
+}
+
+.container-sidebar-right ul li::before {
+  content: counter(cnn-counter);
+  position: absolute;
+  left: 0;
+  top: 0.85rem;
+  font-size: 1.2rem;
+  font-weight: 900;
+  color: var(--cnn-red);
+  line-height: 1;
+}
+
+.container-sidebar-right ul li a {
+  color: var(--cnn-black);
+  font-weight: 700;
+  text-decoration: none;
+}
+.container-sidebar-right ul li a:hover {
+  color: var(--cnn-red);
+}
+
+/* ========================================================
+   LIVE BREAKING / ANNOUNCEMENT BAR
+======================================================== */
+.technews-announcement-bar {
+  background: #000000 !important;
+  color: #ffffff;
+  border-left: 5px solid var(--cnn-red) !important;
+  border-radius: 0 !important;
+  padding: 0.65rem 1.25rem !important;
+  margin-bottom: 2rem !important;
+}
+
+.technews-announcement-bar .badge {
+  background: var(--cnn-red) !important;
+  font-size: 0.75rem;
+  font-weight: 900;
+  letter-spacing: 0.5px;
+  border-radius: 2px;
+}
+
+.technews-announcement-bar .fw-semibold {
+  color: #ffffff !important;
+  font-size: 0.92rem;
+}
+
+/* ========================================================
+   SINGLE ARTICLE VIEW (CNN Long-form Editorial)
+======================================================== */
+.view-article .page-header h1 {
+  font-size: 2.65rem !important;
+  font-weight: 900 !important;
+  line-height: 1.15 !important;
+  letter-spacing: -0.03em !important;
+  color: var(--cnn-black) !important;
+  margin-bottom: 1.25rem !important;
+}
+
+.view-article .item-image,
+.view-article figure.item-image {
+  float: none !important;
+  display: block !important;
+  margin: 0 0 2rem 0 !important;
+  clear: both !important;
+}
+
+.view-article .item-image img {
+  border-radius: 0 !important;
+  width: 100%;
+  max-height: 520px;
+  object-fit: cover;
+}
+
+.view-article .item-image figcaption {
+  font-size: 0.8rem;
+  color: var(--cnn-text-muted);
+  border-left: 2px solid var(--cnn-red);
+  padding-left: 0.6rem;
+  margin-top: 0.5rem;
+  font-weight: 600;
+}
+
+.view-article .com-content-article__body {
+  font-size: 1.12rem !important;
+  line-height: 1.85 !important;
+  color: #262626 !important;
+}
+
+.view-article .com-content-article__body p.lead {
+  font-size: 1.3rem !important;
+  font-weight: 600 !important;
+  line-height: 1.5 !important;
+  color: var(--cnn-black) !important;
+  border-left: 4px solid var(--cnn-red) !important;
+  padding-left: 1rem !important;
+  margin: 1.5rem 0 !important;
+}
+
+/* Verified Source Attribution Banner */
+.technews-source-attribution {
+  background: var(--cnn-bg-light) !important;
+  border: 1px solid var(--cnn-border) !important;
+  border-left: 4px solid var(--cnn-red) !important;
+  border-radius: 0 !important;
+  padding: 1.25rem !important;
+}
+
+/* ========================================================
+   FOOTER (CNN Style Deep Charcoal & Section Columns)
+======================================================== */
+footer.container-footer {
+  background: var(--cnn-nav-bg) !important;
+  color: #a3a3a3 !important;
+  padding: 3.5rem 0 2rem 0 !important;
+  margin-top: 4rem !important;
+  border-top: 4px solid var(--cnn-red) !important;
+}
+
+footer.container-footer h5 {
+  color: #ffffff !important;
+  font-weight: 900 !important;
+  font-size: 0.95rem !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.5px !important;
+  margin-bottom: 1.25rem !important;
+  border-bottom: 1px solid #262626;
+  padding-bottom: 0.5rem;
+}
+
+footer.container-footer a {
+  color: #a3a3a3 !important;
+  text-decoration: none !important;
+}
+footer.container-footer a:hover {
+  color: #ffffff !important;
+}
+
+footer.container-footer .footer-bottom {
+  border-top: 1px solid #1f1f1f !important;
+  margin-top: 2.5rem !important;
+  padding-top: 1.5rem !important;
+  font-size: 0.8rem !important;
+  color: #737373 !important;
+}
+
+
+/* ========================================================
+   ACCESSIBILITY SUITE (WCAG 2.1/2.2 AA COMPLIANT)
+======================================================== */
+
+/* Floating Accessibility Trigger Button */
+.technews-a11y-trigger {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  background: #000000;
+  color: #ffffff;
+  border: 2px solid #cc0000;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+  z-index: 99999;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.technews-a11y-trigger:hover,
+.technews-a11y-trigger:focus {
+  transform: scale(1.1);
+  background: #cc0000;
+  color: #ffffff;
+  outline: 3px solid #ffff00;
+}
+
+/* Accessibility Modal Dialog */
+.technews-a11y-modal {
+  position: fixed;
+  bottom: 90px;
+  right: 24px;
+  width: 360px;
+  max-width: calc(100vw - 32px);
+  max-height: 80vh;
+  background: #18181b;
+  color: #f4f4f5;
+  border: 2px solid #3f3f46;
+  border-top: 4px solid #cc0000;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6);
+  border-radius: 8px;
+  z-index: 99999;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  font-family: var(--body-font-family);
+}
+
+.technews-a11y-modal[hidden] {
+  display: none !important;
+}
+
+.a11y-modal-header {
+  padding: 1rem 1.25rem;
+  background: #09090b;
+  border-bottom: 1px solid #27272a;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.a11y-modal-title {
+  font-size: 0.95rem;
+  font-weight: 800;
+  color: #ffffff;
+  margin: 0;
+  letter-spacing: -0.01em;
+}
+
+.a11y-close-btn {
+  background: transparent;
+  border: none;
+  color: #a1a1aa;
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0 0.25rem;
+}
+.a11y-close-btn:hover,
+.a11y-close-btn:focus {
+  color: #ffffff;
+  outline: 2px solid #ffff00;
+}
+
+.a11y-modal-body {
+  padding: 1.25rem;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.a11y-section-title {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #a1a1aa;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 0.5rem;
+}
+
+.a11y-btn-group,
+.a11y-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.5rem;
+}
+
+.a11y-btn-group {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.a11y-btn {
+  background: #27272a;
+  color: #f4f4f5;
+  border: 1px solid #3f3f46;
+  border-radius: 4px;
+  padding: 0.5rem 0.4rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  text-align: center;
+  transition: all 0.15s ease;
+}
+
+.a11y-btn:hover,
+.a11y-btn:focus {
+  background: #3f3f46;
+  color: #ffffff;
+  outline: 2px solid #ffff00;
+}
+
+.a11y-btn.active {
+  background: #cc0000;
+  color: #ffffff;
+  border-color: #ef4444;
+}
+
+.a11y-btn.btn-speech {
+  background: #0284c7;
+  color: #ffffff;
+  border-color: #38bdf8;
+  padding: 0.65rem;
+}
+.a11y-btn.btn-speech:hover {
+  background: #0369a1;
+}
+
+.a11y-modal-footer {
+  padding: 0.75rem 1.25rem;
+  background: #09090b;
+  border-top: 1px solid #27272a;
+}
+
+.a11y-reset-btn {
+  width: 100%;
+  background: transparent;
+  color: #e4e4e7;
+  border: 1px dashed #52525b;
+  border-radius: 4px;
+  padding: 0.5rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.a11y-reset-btn:hover {
+  background: #27272a;
+  color: #ffffff;
+}
+
+/* ========================================================
+   ACTIVE ACCESSIBILITY MODES ON BODY
+======================================================== */
+
+/* Font Size Scales */
+body.a11y-font-small {
+  font-size: 88% !important;
+}
+body.a11y-font-large {
+  font-size: 115% !important;
+}
+body.a11y-font-xlarge {
+  font-size: 130% !important;
+}
+
+/* High Contrast Mode (Yellow text on Black) */
+body.a11y-high-contrast {
+  background: #000000 !important;
+  color: #ffff00 !important;
+}
+body.a11y-high-contrast *:not(.technews-a11y-modal *):not(.technews-a11y-trigger *) {
+  background-color: #000000 !important;
+  color: #ffff00 !important;
+  border-color: #ffff00 !important;
+}
+body.a11y-high-contrast a {
+  color: #00ffff !important;
+  text-decoration: underline !important;
+}
+
+/* Dark Mode */
+body.a11y-dark-mode {
+  background-color: #121212 !important;
+  color: #e2e8f0 !important;
+}
+body.a11y-dark-mode *:not(.technews-a11y-modal *):not(.technews-a11y-trigger *) {
+  background-color: #121212 !important;
+  color: #e2e8f0 !important;
+  border-color: #27272a !important;
+}
+body.a11y-dark-mode a {
+  color: #38bdf8 !important;
+}
+
+/* Grayscale */
+body.a11y-grayscale {
+  filter: grayscale(100%) !important;
+}
+
+/* Invert */
+body.a11y-invert {
+  filter: invert(100%) hue-rotate(180deg) !important;
+}
+
+/* Dyslexic Friendly Typography */
+body.a11y-dyslexic-font,
+body.a11y-dyslexic-font * {
+  font-family: 'OpenDyslexic', 'Comic Sans MS', 'Verdana', sans-serif !important;
+  letter-spacing: 0.05em !important;
+}
+
+/* Text & Line Spacing */
+body.a11y-text-spacing p,
+body.a11y-text-spacing h1,
+body.a11y-text-spacing h2,
+body.a11y-text-spacing li {
+  line-height: 2 !important;
+  letter-spacing: 0.08em !important;
+  word-spacing: 0.16em !important;
+}
+
+/* Highlight Links */
+body.a11y-highlight-links a {
+  text-decoration: underline 3px #ffff00 !important;
+  background-color: #000000 !important;
+  color: #ffff00 !important;
+  font-weight: 800 !important;
+  padding: 0 0.2rem !important;
+}
+
+/* Big Cursor */
+body.a11y-big-cursor,
+body.a11y-big-cursor a,
+body.a11y-big-cursor button {
+  cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24"><path fill="%23000" stroke="%23fff" stroke-width="1.5" d="M3 3l7 18 3-7 7-3L3 3z"/></svg>'), auto !important;
+}
+
+/* Pause Animations */
+body.a11y-pause-animations * {
+  animation: none !important;
+  transition: none !important;
+}
+
+
+/* Mobile Search Label Clean */
+.container-header .search label {
+  display: none !important;
+}
+
+/* Breadcrumbs Clean Hide (Global on all pages) */
+.container-breadcrumbs,
+.mod-breadcrumbs,
+nav.mod-breadcrumbs__wrapper,
+nav[aria-label="breadcrumbs"],
+nav[aria-label="Breadcrumbs"],
+.breadcrumb {
+  display: none !important;
+}
+
+/* ========================================================
+   MOBILE APP-STYLE HEADER & HORIZONTAL SCROLL NAV
+   ======================================================== */
+@media (max-width: 991.98px) {
+  .container-header {
+    padding: 0.6rem 0.75rem 0.4rem 0.75rem !important;
+  }
+  .container-header .navbar-brand {
+    margin-bottom: 0.25rem !important;
+  }
+  .container-header .navbar-brand .logo-text {
+    font-size: 1.35rem !important;
+  }
+  .container-header .site-description {
+    font-size: 0.65rem !important;
+    letter-spacing: 0.5px !important;
+  }
+  /* Horizontal swipeable category pills */
+  .container-header .mod-menu,
+  ul.mod-menu,
+  .mod-menu.nav {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    overflow-x: auto !important;
+    -webkit-overflow-scrolling: touch !important;
+    gap: 0.45rem !important;
+    padding: 0.35rem 0.2rem 0.5rem 0.2rem !important;
+    margin: 0 !important;
+    scrollbar-width: none !important; /* Firefox */
+  }
+  .container-header .mod-menu::-webkit-scrollbar,
+  ul.mod-menu::-webkit-scrollbar,
+  .mod-menu.nav::-webkit-scrollbar {
+    display: none !important; /* Chrome / Safari */
+  }
+  .container-header .mod-menu li,
+  .container-header .mod-menu .nav-item,
+  ul.mod-menu li {
+    display: inline-flex !important;
+    flex: 0 0 auto !important;
+    margin: 0 !important;
+  }
+  .container-header .mod-menu a,
+  .container-header .mod-menu li a,
+  .container-header .nav-link,
+  ul.mod-menu li a {
+    display: inline-block !important;
+    white-space: nowrap !important;
+    font-size: 0.78rem !important;
+    font-weight: 700 !important;
+    padding: 0.35rem 0.85rem !important;
+    background: rgba(255, 255, 255, 0.1) !important;
+    border: 1px solid rgba(255, 255, 255, 0.18) !important;
+    border-radius: 20px !important;
+    color: #f1f5f9 !important;
+    text-decoration: none !important;
+    text-transform: capitalize !important;
+    transition: all 0.2s ease !important;
+  }
+  .container-header .mod-menu li.active a,
+  .container-header .mod-menu li.current a,
+  .container-header .mod-menu a:hover,
+  ul.mod-menu li.active a,
+  ul.mod-menu li a:hover {
+    background: var(--cnn-red) !important;
+    border-color: var(--cnn-red) !important;
+    color: #ffffff !important;
+    box-shadow: 0 2px 6px rgba(204, 0, 0, 0.4) !important;
+  }
+  .container-header .mod-finder,
+  .container-header form.mod-finder {
+    margin-top: 0.35rem !important;
+    width: 100% !important;
+  }
+  .container-header .mod-finder input.form-control {
+    font-size: 0.82rem !important;
+    height: 34px !important;
+    width: 100% !important;
+    border-radius: 6px !important;
+  }
+}
+
+/* ========================================================
+   ACCESSIBILITY PANEL SCROLLBAR & OVERLAP PREVENTION
+   ======================================================== */
+.technews-a11y-panel,
+#technews-a11y-dialog,
+.a11y-panel {
+  max-height: calc(100vh - 70px) !important;
+  overflow-y: auto !important;
+  scrollbar-width: thin !important;
+  scrollbar-color: #4b5563 #111827 !important;
+}
+.technews-a11y-panel::-webkit-scrollbar,
+#technews-a11y-dialog::-webkit-scrollbar,
+.a11y-panel::-webkit-scrollbar {
+  width: 6px !important;
+}
+.technews-a11y-panel::-webkit-scrollbar-track,
+#technews-a11y-dialog::-webkit-scrollbar-track,
+.a11y-panel::-webkit-scrollbar-track {
+  background: #111827 !important;
+}
+.technews-a11y-panel::-webkit-scrollbar-thumb,
+#technews-a11y-dialog::-webkit-scrollbar-thumb,
+.a11y-panel::-webkit-scrollbar-thumb {
+  background: #4b5563 !important;
+  border-radius: 4px !important;
+}
+
+/* Floating Trigger Button Mobile Polish */
+@media (max-width: 576px) {
+  .technews-a11y-trigger {
+    width: 44px !important;
+    height: 44px !important;
+    bottom: 20px !important;
+    right: 14px !important;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4) !important;
+    z-index: 1050 !important;
+  }
+  .technews-a11y-trigger svg {
+    width: 20px !important;
+    height: 20px !important;
+  }
+  .items-leading .leading-0 h2 {
+    font-size: 1.5rem !important;
+    line-height: 1.3 !important;
+  }
+}
+
+/* ========================================================
+   CATEGORY BLOG & PAGINATION EDITORIAL POLISH
+   ======================================================== */
+.com-content-category-blog .page-header h1 {
+  font-family: 'Plus Jakarta Sans', sans-serif !important;
+  font-weight: 800 !important;
+  letter-spacing: -0.5px !important;
+  border-left: 5px solid var(--cnn-red) !important;
+  padding-left: 0.85rem !important;
+  margin-bottom: 1.75rem !important;
+}
+.com-content-category-blog .pagination-wrapper {
+  margin-top: 2.5rem !important;
+  padding-top: 1.5rem !important;
+  border-top: 1px solid #e2e8f0 !important;
+}
+.com-content-category-blog .pagination .page-item .page-link {
+  color: #1e293b !important;
+  border: 1px solid #cbd5e1 !important;
+  font-weight: 600 !important;
+  padding: 0.45rem 0.85rem !important;
+}
+.com-content-category-blog .pagination .page-item.active .page-link {
+  background-color: var(--cnn-red) !important;
+  border-color: var(--cnn-red) !important;
+  color: #ffffff !important;
+}
+.com-content-category-blog .pagination .page-item .page-link:hover {
+  background-color: #f1f5f9 !important;
+  color: var(--cnn-red) !important;
+}
+.pagination-counter {
+  color: #64748b !important;
+  font-size: 0.85rem !important;
+  margin-bottom: 0.75rem !important;
+}
+
+/* Image fallback safety: keep aspect ratio and prevent raw broken image icons from overflowing */
+.com-content-category-blog img,
+.com-content-article img {
+  max-width: 100% !important;
+  height: auto !important;
+  background-color: #0f172a !important;
+}
+
+/* Footer High-Contrast Cleanups */
+footer.container-footer .small,
+footer.container-footer [class*="text-muted"],
+footer.container-footer .text-secondary {
+  color: #94a3b8 !important;
+}
