@@ -136,4 +136,3 @@ flowchart TD
 Dikembangkan oleh **Dedy** sebagai proyek portofolio komprehensif yang mengintegrasikan rekayasa CMS modern, otomatisasi data pipeline, optimasi frontend editorial, dan standar aksesibilitas web internasional.
 
 * **Live Website:** [http://technews-id.rf.gd](http://technews-id.rf.gd)
-* **LinkedIn:** [Profil LinkedIn](https://linkedin.com)
