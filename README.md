@@ -25,7 +25,6 @@ Widget aksesibilitas mengambang (*floating widget*) ramah disabilitas yang mendu
 * **Peregangan Spasi Teks:** Mengatur *letter-spacing* dan *line-height* untuk kenyamanan membaca.
 * **Penyorot Tautan (Highlight Links) & Kursor Besar.**
 * **Text-to-Speech (TTS) Bahasa Indonesia:** Pembaca suara berbasis *Web Speech Synthesis API* dengan dialek `id-ID`.
-* **State Persistence:** Menyimpan preferensi pengguna melalui `localStorage`.
 
 ### 3. 🎨 Editorial UI/UX ala CNN International & Mobile-First
 * **Tipografi Modern:** Menggunakan Google Font *Plus Jakarta Sans*.
@@ -87,7 +86,7 @@ flowchart TD
 
 ## 📂 Struktur Direktori Utama
 
-```
+```text
 ├── cli/
 │   ├── news_aggregator.php    # Core Multi-Source Ingestion & Classification Engine
 │   ├── run_aggregator.bat     # Windows Batch Runner
@@ -98,7 +97,7 @@ flowchart TD
 │   └── js/
 │       └── user.js            # Accessibility Suite (WCAG AA) & Lazy WebCron Logic
 ├── images/technews/           # Asset visual beresolusi tinggi (Chip, Gadget, Cyber, Space)
-├── configuration.php          # Konfigurasi Environment Joomla
+├── configuration.php.dist     # Template konfigurasi Joomla (salin ke configuration.php; configuration.php di-gitignore)
 └── technews_database_backup.sql # Dump Database Produksi (76 tabel)
 ```
 
@@ -114,15 +113,19 @@ flowchart TD
 
 2. **Clone & Setup Database:**
    ```bash
-   git clone https://github.com/username/technews-id.git
+   git clone https://github.com/dedyputra2024/technews-id.git
    cd technews-id
    ```
-   * Buat database baru di MySQL: `joomla_db`.
-   * Import file [technews_database_backup.sql](technews_database_backup.sql).
+   * Buat database baru di MySQL (misalnya `joomla_db`).
+   * Import file dump produksi [technews_database_backup.sql](technews_database_backup.sql) ke database tersebut.
 
-3. **Konfigurasi:**
-   * Sesuaikan kredensial database di `configuration.php`.
-   * Buka website di browser: `http://localhost/joomla`.
+3. **Konfigurasi Environment:**
+   * Salin template `configuration.php.dist` menjadi `configuration.php` (karena `configuration.php` diabaikan oleh `.gitignore`):
+     ```bash
+     cp configuration.php.dist configuration.php
+     ```
+   * Sesuaikan kredensial database (`$host`, `$user`, `$password`, `$db`, `$dbprefix`) di dalam `configuration.php`.
+   * Buka website di browser (misalnya `http://localhost/technews-id`).
 
 4. **Eksekusi Penarikan Berita Manual:**
    ```bash
@@ -133,6 +136,7 @@ flowchart TD
 
 ## 👨‍💻 Pengembang
 
-Dikembangkan oleh **Dedy** sebagai proyek portofolio komprehensif yang mengintegrasikan rekayasa CMS modern, otomatisasi data pipeline, optimasi frontend editorial, dan standar aksesibilitas web internasional.
+Dikembangkan oleh **Dedy Saputra** ([@dedyputra2024](https://github.com/dedyputra2024)) sebagai proyek portofolio komprehensif yang mengintegrasikan rekayasa CMS modern, otomatisasi data pipeline, optimasi frontend editorial, dan standar aksesibilitas web internasional.
 
+* **GitHub:** [https://github.com/dedyputra2024](https://github.com/dedyputra2024)
 * **Live Website:** [http://technews-id.rf.gd](http://technews-id.rf.gd)
